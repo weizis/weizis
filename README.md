@@ -1,16 +1,19 @@
-## Hi there 👋
+# Привет, я Настя 👋
 
-<!--
-**weizis/weizis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я software developer, разрабатываю desktop-приложения на C#.
+Интересуюсь проектированием БД и архитектурой приложений.
 
-Here are some ideas to get you started:
+## Технологии
+- C#
+- WPF
+- PostgreSQL
+- SQL
+- MVVM
+- Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+- Учебное приложение для изучения иностранных языков
+- Курсовая работа с проектированием БД и клиентским приложением
+
+## Цели
+Хочу развиваться как .NET-разработчик и работать с прикладными проектами.
