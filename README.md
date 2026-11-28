@@ -107,16 +107,23 @@
 - ORM и миграции
 - Транзакции и обеспечение целостности данных
 
+
 ### Веб-разработка
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,react,php,laravel,vite&theme=dark"/>
 </p>
 
-- Разработка пользовательских веб-интерфейсов
+Более года изучала JavaScript и технологии веб-разработки. Применяла полученные знания в учебных и командных проектах, в том числе при разработке пользовательских интерфейсов на хакатонах.
+
+- Разработка и стилизация веб-интерфейсов
+- Работа с JavaScript и DOM
+- Разработка компонентов на React
 - Взаимодействие клиентской части с REST API
-- Работа с JSON
+- Обработка JSON
 - Интеграция frontend- и backend-компонентов
+- Адаптивная вёрстка
+
 
 ### Инструменты разработки
 
@@ -128,50 +135,146 @@
 ![Swagger](https://img.shields.io/badge/Swagger-30204D?style=flat-square&logo=swagger&logoColor=white)
 ![NuGet](https://img.shields.io/badge/NuGet-30204D?style=flat-square&logo=nuget&logoColor=white)
 
+
 ## Проекты
 
 ### Анализ данных и автоматизация
 
-| Проект | Описание | Технологии |
-|---|---|---|
-| [AutoReportGenerator](https://github.com/weizis/AutoReportGenerator) | Анализ продаж и автоматическое формирование многолистовых Excel-отчётов с диаграммами | Python, Pandas, OpenPyXL |
-| [ReportAutomationService](https://github.com/weizis/ReportAutomationService) | Получение данных через REST API, обработка JSON и генерация отчётов по расписанию | Python, Requests, Pandas, Jinja2, APScheduler |
-| [DataLogParser](https://github.com/weizis/DataLogParser) | Асинхронный парсинг CSV-файлов и статистический анализ измерений | C#, .NET, LINQ, MSTest |
-| [CalibrationDataApp](https://github.com/weizis/CalibrationDataApp) | Калибровка солнечных датчиков, обработка и визуализация измерений | C#, WPF, OxyPlot |
+#### [CustomerBehaviorAnalytics](https://github.com/weizis/CustomerBehaviorAnalytics)
+
+Исследовательский анализ покупательского поведения, сегментация клиентов и разработка бизнес-рекомендаций по удержанию покупателей интернет-магазина.
+
+![Python](https://img.shields.io/badge/Python-5B3B8C?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-5B3B8C?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-5B3B8C?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-5B3B8C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-5B3B8C?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-5B3B8C?style=flat-square)
+
+#### [AutoReportGenerator](https://github.com/weizis/AutoReportGenerator)
+
+Автоматизированная обработка данных о продажах, расчёт аналитических показателей и формирование многолистовых Excel-отчётов с диаграммами.
+
+![Python](https://img.shields.io/badge/Python-5B3B8C?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-5B3B8C?style=flat-square)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-5B3B8C?style=flat-square)
+
+#### [ReportAutomationService](https://github.com/weizis/ReportAutomationService)
+
+Сервис автоматизированного получения данных через REST API, обработки JSON и формирования HTML-отчётов по расписанию.
+
+![Python](https://img.shields.io/badge/Python-5B3B8C?style=flat-square)
+![Requests](https://img.shields.io/badge/Requests-5B3B8C?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-5B3B8C?style=flat-square)
+![Jinja2](https://img.shields.io/badge/Jinja2-5B3B8C?style=flat-square)
+![APScheduler](https://img.shields.io/badge/APScheduler-5B3B8C?style=flat-square)
+
+#### [DataLogParser](https://github.com/weizis/DataLogParser)
+
+Консольное приложение для асинхронного парсинга CSV-файлов и статистического анализа измерений датчиков.
+
+![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-30204D?style=flat-square)
+![LINQ](https://img.shields.io/badge/LINQ-30204D?style=flat-square)
+![MSTest](https://img.shields.io/badge/MSTest-30204D?style=flat-square)
+
+#### [CalibrationDataApp](https://github.com/weizis/CalibrationDataApp)
+
+Приложение для калибровки солнечных датчиков, обработки экспериментальных измерений и визуализации результатов.
+
+![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-30204D?style=flat-square)
+![OxyPlot](https://img.shields.io/badge/OxyPlot-30204D?style=flat-square)
+![Hackathon](https://img.shields.io/badge/Хакатон-3_место-8B5CF6?style=flat-square)
+
+---
 
 ### Прикладные информационные системы
 
-| Проект | Описание | Технологии |
-|---|---|---|
-| [LangSpace](https://github.com/weizis/langspace) | Информационная система для изучения иностранных языков, работы с учебными материалами и тестирования | C#, WPF, PostgreSQL, EF Core |
-| [CookingApp](https://github.com/weizis/CookingApp) | Система управления рецептами, блюдами, продуктами и пользователями | C#, WPF, PostgreSQL, Docker |
+#### [LangSpace](https://github.com/weizis/langspace)
+
+Информационная система для изучения иностранных языков с учебными материалами, лексическими карточками, грамматическими правилами и тестированием.
+
+![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-30204D?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30204D?style=flat-square)
+![EF Core](https://img.shields.io/badge/EF_Core-30204D?style=flat-square)
+
+#### [CookingApp](https://github.com/weizis/CookingApp)
+
+Информационная система управления рецептами, блюдами, продуктами и пользователями с реализацией бизнес-логики на уровне приложения и базы данных.
+
+![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
+![WPF](https://img.shields.io/badge/WPF-30204D?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30204D?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-30204D?style=flat-square)
+
+---
 
 ### Backend и REST API
 
-| Проект | Описание | Технологии |
-|---|---|---|
-| [OrderService](https://github.com/weizis/OrderService) | Backend-сервис управления заказами | ASP.NET Core, EF Core, PostgreSQL |
-| [BookShopWebAPI](https://github.com/weizis/BookShopWebAPI) | API для управления каталогом книг и авторов с JWT-аутентификацией | ASP.NET Core, EF Core, JWT |
-| [Todo API](https://github.com/weizis/todo-api) | REST API и веб-интерфейс управления задачами | PHP, Laravel, SQLite |
+#### [OrderService](https://github.com/weizis/OrderService)
+
+Backend-сервис для управления заказами, обработки HTTP-запросов и взаимодействия с реляционной базой данных.
+
+![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-30204D?style=flat-square)
+![EF Core](https://img.shields.io/badge/EF_Core-30204D?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30204D?style=flat-square)
+
+#### [BookShopWebAPI](https://github.com/weizis/BookShopWebAPI)
+
+REST API для управления каталогом книг и авторов с поиском, фильтрацией и JWT-аутентификацией.
+
+![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-30204D?style=flat-square)
+![EF Core](https://img.shields.io/badge/EF_Core-30204D?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-30204D?style=flat-square)
+
+#### [Todo API](https://github.com/weizis/todo-api)
+
+REST API и веб-интерфейс для управления задачами, их статусами и содержимым.
+
+![PHP](https://img.shields.io/badge/PHP-30204D?style=flat-square)
+![Laravel](https://img.shields.io/badge/Laravel-30204D?style=flat-square)
+![SQLite](https://img.shields.io/badge/SQLite-30204D?style=flat-square)
+
+---
 
 ### Искусственный интеллект
 
-| Проект | Описание | Технологии |
-|---|---|---|
-| [MultiAgentEventPlatform](https://github.com/weizis/MultiAgentEventPlatform) | Экспериментальная платформа моделирования взаимодействия автономных AI-агентов и визуализации социальных связей | Python, FastAPI, React, GigaChat, Docker |
+#### [MultiAgentEventPlatform](https://github.com/weizis/MultiAgentEventPlatform)
+
+Экспериментальная веб-платформа моделирования взаимодействия автономных AI-агентов с индивидуальными характеристиками и визуализацией социальных связей.
+
+![Python](https://img.shields.io/badge/Python-5B3B8C?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-5B3B8C?style=flat-square)
+![React](https://img.shields.io/badge/React-5B3B8C?style=flat-square)
+![GigaChat](https://img.shields.io/badge/GigaChat-5B3B8C?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-5B3B8C?style=flat-square)
+
+---
 
 ### Алгоритмы и инструменты разработки
 
-| Проект | Описание | Технологии |
-|---|---|---|
-| [DataAlgorithms](https://github.com/weizis/DataAlgorithms) | Коллекция обобщённых алгоритмов поиска и сортировки с модульными тестами | C#, .NET, Generics, MSTest |
-| [loglint](https://github.com/weizis/loglint) | Статический анализатор Go-кода для проверки лог-сообщений | Go, Go Analysis, YAML |
+#### [DataAlgorithms](https://github.com/weizis/DataAlgorithms)
 
-### Веб-проекты
+Коллекция обобщённых алгоритмов поиска и сортировки с поддержкой пользовательских типов данных и модульным тестированием.
 
-| Проект | Описание | Технологии |
-|---|---|---|
-| [AlinaMonopoly](https://github.com/weizis/AlinaMonopoly) | Тематический многостраничный веб-интерфейс | HTML, CSS, JavaScript |
+![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
+![.NET](https://img.shields.io/badge/.NET-30204D?style=flat-square)
+![Generics](https://img.shields.io/badge/Generics-30204D?style=flat-square)
+![MSTest](https://img.shields.io/badge/MSTest-30204D?style=flat-square)
+
+#### [loglint](https://github.com/weizis/loglint)
+
+Инструмент статического анализа Go-кода для проверки лог-сообщений и автоматизации контроля качества логирования.
+
+![Go](https://img.shields.io/badge/Go-30204D?style=flat-square)
+![Go Analysis](https://img.shields.io/badge/Go_Analysis-30204D?style=flat-square)
+![YAML](https://img.shields.io/badge/YAML-30204D?style=flat-square)
+![CLI](https://img.shields.io/badge/CLI-30204D?style=flat-square)
+
 
 ## Образование
 
