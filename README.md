@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/Python-5B3B8C?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-30204D?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
+
 ## Обо мне
 
 Я разработчик программного обеспечения с коммерческим опытом. Занимаюсь разработкой прикладных систем, проектированием баз данных, обработкой информации и автоматизацией процессов.
