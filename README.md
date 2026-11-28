@@ -3,10 +3,15 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100E1B,50:30204D,100:8B5CF6&height=220&section=header&text=Anastasia%20Mikheeva&fontSize=40&fontColor=E1D7FF&fontAlignY=35&desc=Software%20Developer&descSize=18&descAlignY=55"/>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1500&color=B49AFA&center=true&vCenter=true&width=600&lines=Разработка+программного+обеспечения;Анализ+и+обработка+данных;Автоматизация+процессов"/>
-</p>
+<h3 align="center">
+  Разработка ПО · Анализ данных · Автоматизация
+</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-30204D?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-5B3B8C?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-30204D?style=for-the-badge&logo=postgresql&logoColor=white"/>
+</p>
 ## Обо мне
 
 Я разработчик программного обеспечения с коммерческим опытом. Занимаюсь разработкой прикладных систем, проектированием баз данных, обработкой информации и автоматизацией процессов.
@@ -216,29 +221,21 @@
 - Искусственный интеллект
 - Алгоритмы и структуры данных
 
+
+
 ## Контакты
 
-<p>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Электронная_почта-5B3B8C?style=for-the-badge&logo=gmail&logoColor=white"/>
+<p align="center">
+  <a href="mailto:weizis@mail.ru">
+    <img src="https://img.shields.io/badge/weizis%40mail.ru-5B3B8C?style=for-the-badge&logo=maildotru&logoColor=white"/>
+  </a>
+  <a href="https://t.me/weizis">
+    <img src="https://img.shields.io/badge/Telegram-6D4BA8?style=for-the-badge&logo=telegram&logoColor=white"/>
   </a>
   <a href="https://github.com/weizis">
     <img src="https://img.shields.io/badge/GitHub-30204D?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
-
-## Активность GitHub
-
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=weizis&show_icons=true&bg_color=100E1B&title_color=B49AFA&text_color=E1D7FF&icon_color=8B5CF6&hide_border=true&locale=ru"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=weizis&layout=compact&bg_color=100E1B&title_color=B49AFA&text_color=E1D7FF&hide_border=true&locale=ru"/>
-</p>
-
-<p align="center">
-  <img width="90%" src="https://streak-stats.demolab.com?user=weizis&hide_border=true&background=100E1B&ring=8B5CF6&fire=B49AFA&currStreakNum=E1D7FF&sideNums=E1D7FF&currStreakLabel=B49AFA&sideLabels=B49AFA&dates=A69BBD&locale=ru"/>
-</p>
-
-### График активности
 
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/weizis/weizis/output/github-snake.svg"/>
@@ -247,3 +244,4 @@
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100E1B,50:30204D,100:8B5CF6&height=120&section=footer"/>
 </p>
+
