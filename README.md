@@ -239,10 +239,6 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/weizis/weizis/output/github-snake.svg"/>
-</p>
-
-<p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100E1B,50:30204D,100:8B5CF6&height=120&section=footer"/>
 </p>
 
