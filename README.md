@@ -212,15 +212,6 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30204D?style=flat-square)
 ![EF Core](https://img.shields.io/badge/EF_Core-30204D?style=flat-square)
 
-#### [CookingApp](https://github.com/weizis/CookingApp)
-
-Информационная система управления рецептами, блюдами, продуктами и пользователями с реализацией бизнес-логики на уровне приложения и базы данных.
-
-![C#](https://img.shields.io/badge/C%23-30204D?style=flat-square)
-![WPF](https://img.shields.io/badge/WPF-30204D?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-30204D?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-30204D?style=flat-square)
-
 ---
 
 ### Backend и REST API
