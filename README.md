@@ -234,14 +234,6 @@ REST API для управления каталогом книг и авторо
 ![EF Core](https://img.shields.io/badge/EF_Core-30204D?style=flat-square)
 ![JWT](https://img.shields.io/badge/JWT-30204D?style=flat-square)
 
-#### [Todo API](https://github.com/weizis/todo-api)
-
-REST API и веб-интерфейс для управления задачами, их статусами и содержимым.
-
-![PHP](https://img.shields.io/badge/PHP-30204D?style=flat-square)
-![Laravel](https://img.shields.io/badge/Laravel-30204D?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-30204D?style=flat-square)
-
 ---
 
 ### Искусственный интеллект
